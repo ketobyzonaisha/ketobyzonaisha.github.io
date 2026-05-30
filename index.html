@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keto With Zonaisha — Transform Your Body Naturally</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green-dark: #1a3a2a;
+    --green-mid: #2d6a4f;
+    --green-light: #52b788;
+    --gold: #d4a843;
+    --gold-light: #f0c96b;
+    --cream: #fdf8f0;
+    --white: #ffffff;
+    --text-dark: #1a1a1a;
+    --text-gray: #555;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Raleway', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 60%, #1b4332 100%);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(212,168,67,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -5%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(82,183,136,0.2) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid rgba(212,168,67,0.3);
+    position: relative;
+    z-index: 2;
+  }
+
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: 1px;
+  }
+
+  .logo span { color: var(--gold); }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+
+  nav ul li a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+
+  nav ul li a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 80px 40px 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+
+  .hero-text h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-text p {
+    color: rgba(255,255,255,0.8);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    font-weight: 300;
+  }
+
+  .hero-badges {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+  }
+
+  .badge {
+    background: rgba(212,168,67,0.2);
+    border: 1px solid rgba(212,168,67,0.5);
+    color: var(--gold-light);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* ── CTA BUTTON ── */
+  .cta-main {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold) 0%, #e8b84b 50%, var(--gold) 100%);
+    background-size: 200% auto;
+    color: var(--green-dark);
+    padding: 18px 40px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.4s;
+    box-shadow: 0 8px 30px rgba(212,168,67,0.4);
+    animation: pulse 2s infinite;
+  }
+
+  .cta-main:hover {
+    background-position: right center;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(212,168,67,0.6);
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 8px 30px rgba(212,168,67,0.4); }
+    50% { box-shadow: 0 8px 50px rgba(212,168,67,0.7); }
+  }
+
+  .hero-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(212,168,67,0.3);
+    border-radius: 24px;
+    padding: 40px;
+    backdrop-filter: blur(10px);
+    animation: floatUp 3s ease-in-out infinite;
+  }
+
+  @keyframes floatUp {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .hero-card .avocado {
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .hero-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .stat {
+    background: rgba(212,168,67,0.1);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .stat .number {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .stat .label {
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.7);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+  }
+
+  /* ── CLICKBANK HIGHLIGHT SECTION ── */
+  .clickbank-section {
+    background: linear-gradient(135deg, #0d1f17 0%, var(--green-dark) 50%, #0d1f17 100%);
+    padding: 80px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .clickbank-section::before {
+    content: '💰';
+    position: absolute;
+    font-size: 15rem;
+    opacity: 0.04;
+    top: -20px;
+    right: -20px;
+  }
+
+  .section-label {
+    text-align: center;
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 15px;
+    font-weight: 600;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 15px;
+  }
+
+  .section-title span { color: var(--gold); }
+
+  .section-sub {
+    text-align: center;
+    color: rgba(255,255,255,0.6);
+    font-size: 1rem;
+    margin-bottom: 60px;
+    font-weight: 300;
+  }
+
+  .clickbank-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto 50px;
+  }
+
+  .cb-card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.07), rgba(255,255,255,0.02));
+    border: 1px solid rgba(212,168,67,0.25);
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cb-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+  }
+
+  .cb-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 50px rgba(212,168,67,0.2);
+  }
+
+  .cb-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+
+  .cb-card h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+  }
+
+  .cb-card p {
+    color: rgba(255,255,255,0.65);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .commission-badge {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--green-dark);
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    display: inline-block;
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+  .commission-badge:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(212,168,67,0.5);
+  }
+
+  /* ── FEATURED PRODUCT ── */
+  .featured-product {
+    max-width: 800px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, rgba(212,168,67,0.15), rgba(212,168,67,0.05));
+    border: 2px solid var(--gold);
+    border-radius: 24px;
+    padding: 50px 40px;
+    text-align: center;
+    position: relative;
+  }
+
+  .featured-tag {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--green-dark);
+    padding: 6px 25px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .featured-product h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--white);
+    margin-bottom: 15px;
+  }
+
+  .featured-product p {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+
+  .commission-big {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .commission-label {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 30px;
+  }
+
+  .cta-clickbank {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--green-dark);
+    padding: 20px 50px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    box-shadow: 0 10px 40px rgba(212,168,67,0.5);
+  }
+
+  .cta-clickbank:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 50px rgba(212,168,67,0.7);
+  }
+
+  /* ── ARTICLE SECTION ── */
+  .articles-section {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+  }
+
+  .article-card {
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.08);
+    transition: all 0.4s;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+
+  .article-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 50px rgba(0,0,0,0.12);
+  }
+
+  .article-img {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+  }
+
+  .article-img.green { background: linear-gradient(135deg, #d8f3dc, #b7e4c7); }
+  .article-img.gold { background: linear-gradient(135deg, #fff3cd, #fde68a); }
+  .article-img.teal { background: linear-gradient(135deg, #caf0f8, #90e0ef); }
+
+  .article-content { padding: 25px; }
+
+  .article-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--green-mid);
+    margin-bottom: 10px;
+  }
+
+  .article-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+    line-height: 1.4;
+  }
+
+  .article-content p {
+    color: var(--text-gray);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .read-more {
+    color: var(--green-mid);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: gap 0.3s;
+  }
+
+  .read-more:hover { gap: 14px; color: var(--gold); }
+
+  /* ── HOW IT WORKS ── */
+  .how-section {
+    background: linear-gradient(180deg, #f0faf4 0%, var(--cream) 100%);
+    padding: 80px 40px;
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 50px auto 0;
+    position: relative;
+  }
+
+  .steps-grid::before {
+    content: '';
+    position: absolute;
+    top: 35px;
+    left: 12%;
+    right: 12%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--green-light), var(--gold));
+  }
+
+  .step {
+    text-align: center;
+    position: relative;
+  }
+
+  .step-num {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+    color: var(--white);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    box-shadow: 0 5px 20px rgba(45,106,79,0.3);
+    position: relative;
+    z-index: 1;
+  }
+
+  .step h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--green-dark);
+    margin-bottom: 10px;
+  }
+
+  .step p {
+    font-size: 0.82rem;
+    color: var(--text-gray);
+    line-height: 1.6;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials {
+    padding: 80px 40px;
+    background: var(--white);
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 50px auto 0;
+  }
+
+  .testimonial {
+    background: var(--cream);
+    border-radius: 20px;
+    padding: 30px;
+    border-left: 4px solid var(--gold);
+    position: relative;
+  }
+
+  .testimonial::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    color: rgba(212,168,67,0.2);
+    position: absolute;
+    top: 5px;
+    right: 20px;
+    line-height: 1;
+  }
+
+  .testimonial p {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--text-gray);
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .author-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    background: linear-gradient(135deg, var(--green-light), var(--green-mid));
+  }
+
+  .author-info strong {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+  }
+
+  .author-info span {
+    font-size: 0.75rem;
+    color: var(--gold);
+  }
+
+  .stars { color: var(--gold); font-size: 0.85rem; margin-bottom: 12px; }
+
+  /* ── FINAL CTA ── */
+  .final-cta {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+    padding: 100px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .final-cta::before {
+    content: '🥑';
+    position: absolute;
+    font-size: 20rem;
+    opacity: 0.04;
+    top: -50px;
+    left: -50px;
+  }
+
+  .final-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--white);
+    margin-bottom: 20px;
+    position: relative;
+  }
+
+  .final-cta h2 span { color: var(--gold); }
+
+  .final-cta p {
+    color: rgba(255,255,255,0.7);
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #0d1f17;
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 30px 40px;
+    font-size: 0.82rem;
+  }
+
+  footer span { color: var(--gold); }
+
+  /* ── FLOATING CTA ── */
+  .floating-cta {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--green-dark);
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 8px 30px rgba(212,168,67,0.5);
+    z-index: 999;
+    animation: bounce 2s infinite;
+    letter-spacing: 0.5px;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; padding: 50px 20px; }
+    .hero-text h1 { font-size: 2.2rem; }
+    .clickbank-grid { grid-template-columns: 1fr; }
+    .articles-grid { grid-template-columns: 1fr; }
+    .steps-grid { grid-template-columns: 1fr 1fr; }
+    .steps-grid::before { display: none; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    nav ul { display: none; }
+    .section-title { font-size: 1.8rem; }
+    .final-cta h2 { font-size: 2rem; }
+    .floating-cta { bottom: 15px; right: 15px; padding: 12px 18px; font-size: 0.78rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- FLOATING CTA -->
+<a href="https://www.clickbank.com" target="_blank" class="floating-cta">🥑 Get My Keto Plan →</a>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <div class="logo">Keto With <span>Zonaisha</span></div>
+    <ul>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#plan">Get My Plan</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-text">
+      <div class="hero-badges">
+        <span class="badge">✨ Proven Results</span>
+        <span class="badge">🔥 Science-Backed</span>
+      </div>
+      <h1>Transform Your Body With <em>Keto</em> — The Smart Way</h1>
+      <p>Hi, I'm Zonaisha! I help women lose weight naturally with easy, delicious keto meal plans and science-backed strategies. No starving. No complicated diets. Just real results.</p>
+      <a href="https://www.clickbank.com" target="_blank" class="cta-main">🥑 Get My FREE Custom Keto Plan</a>
+    </div>
+
+    <div class="hero-card">
+      <div class="avocado">🥑</div>
+      <h3>Real Results Speak Louder</h3>
+      <div class="stats">
+        <div class="stat">
+          <div class="number">10kg</div>
+          <div class="label">Avg Weight Loss</div>
+        </div>
+        <div class="stat">
+          <div class="number">30</div>
+          <div class="label">Days Plan</div>
+        </div>
+        <div class="stat">
+          <div class="number">5K+</div>
+          <div class="label">Women Helped</div>
+        </div>
+        <div class="stat">
+          <div class="number">98%</div>
+          <div class="label">Success Rate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- CLICKBANK HIGHLIGHT SECTION -->
+<section class="clickbank-section" id="plan">
+  <p class="section-label">⭐ Exclusive Partnership</p>
+  <h2 class="section-title">My <span>Recommended</span> Keto Products</h2>
+  <p class="section-sub">Carefully selected and personally verified programs to fast-track your keto journey</p>
+
+  <div class="clickbank-grid">
+    <div class="cb-card">
+      <div class="icon">🍽️</div>
+      <h4>Custom Keto Diet</h4>
+      <p>A fully personalized 8-week keto meal plan based on your food preferences, body type, and goals. Used by thousands worldwide.</p>
+      <a href="YOUR_CLICKBANK_LINK_HERE" target="_blank" class="commission-badge">⭐ Get My Custom Plan</a>
+    </div>
+    <div class="cb-card">
+      <div class="icon">🥖</div>
+      <h4>Keto Breads</h4>
+      <p>Delicious keto-friendly bread recipes that keep you in ketosis while satisfying your carb cravings. Perfect for beginners.</p>
+      <a href="YOUR_CLICKBANK_LINK_HERE" target="_blank" class="commission-badge">🍞 Try Keto Breads Free</a>
+    </div>
+    <div class="cb-card">
+      <div class="icon">⚡</div>
+      <h4>Keto Cycle Program</h4>
+      <p>Advanced cyclical keto protocol designed for maximum fat burning while maintaining energy levels and muscle mass.</p>
+      <a href="YOUR_CLICKBANK_LINK_HERE" target="_blank" class="commission-badge">💪 Start Burning Fat Now</a>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCT -->
+  <div class="featured-product">
+    <span class="featured-tag">⭐ TOP RECOMMENDED</span>
+    <h3>Custom Keto Diet Plan</h3>
+    <p>The #1 rated keto program. You will receive a fully customized 8-week meal plan, grocery lists, recipe books, and personal coaching support — everything you need to lose weight fast!</p>
+    <span class="commission-big">100% Personalized</span>
+    <span class="commission-label">Made Just For Your Body & Goals</span>
+    <a href="YOUR_CLICKBANK_LINK_HERE" target="_blank" class="cta-clickbank">🔥 Start Your FREE Keto Quiz Now</a>
+  </div>
+</section>
+
+<!-- ARTICLES SECTION -->
+<section class="articles-section" id="articles">
+  <p class="section-label">📖 Keto Knowledge</p>
+  <h2 class="section-title" style="color: var(--green-dark);">Latest <span style="color: var(--gold);">Keto</span> Articles</h2>
+  <p class="section-sub" style="color: var(--text-gray);">Everything you need to start and succeed on your keto journey</p>
+
+  <div class="articles-grid">
+    <div class="article-card">
+      <div class="article-img green">🥗</div>
+      <div class="article-content">
+        <p class="article-tag">Beginner Guide</p>
+        <h3>Keto Diet For Beginners — Complete Step by Step Guide</h3>
+        <p>New to keto? Learn exactly what to eat, what to avoid, and how to start losing weight from day one with this easy guide.</p>
+        <a href="#plan" class="read-more">Read More →</a>
+      </div>
+    </div>
+
+    <div class="article-card">
+      <div class="article-img gold">🍳</div>
+      <div class="article-content">
+        <p class="article-tag">Meal Planning</p>
+        <h3>7-Day Keto Meal Plan For Fast Weight Loss</h3>
+        <p>A complete week of keto-approved breakfast, lunch, dinner and snacks that are simple, delicious and effective.</p>
+        <a href="#plan" class="read-more">Read More →</a>
+      </div>
+    </div>
+
+    <div class="article-card">
+      <div class="article-img teal">📋</div>
+      <div class="article-content">
+        <p class="article-tag">Food Guide</p>
+        <h3>Keto Food List — What To Eat & What To Avoid</h3>
+        <p>The ultimate keto-approved food list. Print it, save it, and take it grocery shopping to stay on track every single day.</p>
+        <a href="#plan" class="read-more">Read More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how">
+  <p class="section-label">🔄 Simple Process</p>
+  <h2 class="section-title" style="color: var(--green-dark);">How It <span style="color: var(--gold);">Works</span></h2>
+
+  <div class="steps-grid">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Take Free Quiz</h4>
+      <p>Answer a few simple questions about your body type, goals, and food preferences</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Get Custom Plan</h4>
+      <p>Receive a fully personalized 8-week keto meal plan made just for you</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>Follow The Plan</h4>
+      <p>Easy-to-follow recipes, grocery lists and daily meal guides delivered to you</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>See Results 🎉</h4>
+      <p>Watch the weight come off naturally as your body enters fat-burning ketosis</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <p class="section-label">💬 Success Stories</p>
+  <h2 class="section-title" style="color: var(--green-dark);">Women Who <span style="color: var(--gold);">Transformed</span></h2>
+
+  <div class="testimonials-grid">
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>I lost 8kg in just 6 weeks following Zonaisha's keto plan. The custom meal plan made everything so easy. I never felt hungry and the recipes are absolutely delicious!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">👩</div>
+        <div class="author-info">
+          <strong>Sarah M.</strong>
+          <span>Lost 8kg in 6 weeks</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>After trying every diet imaginable, keto finally worked for me. Zonaisha's guide was so clear and easy to follow. Down 12kg and feeling the best I've felt in years!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">👩‍🦱</div>
+        <div class="author-info">
+          <strong>Fatima K.</strong>
+          <span>Lost 12kg in 8 weeks</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <p>The custom keto plan was a game changer! I got meals that actually suit my taste. No boring food, no starving. Just consistent, beautiful weight loss results.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">👩‍🦰</div>
+        <div class="author-info">
+          <strong>Ayesha R.</strong>
+          <span>Lost 6kg in 4 weeks</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <h2>Ready To Start Your <span>Keto Journey?</span></h2>
+  <p>Join thousands of women who have already transformed their bodies with a personalized keto plan made just for them.</p>
+  <a href="https://www.clickbank.com" target="_blank" class="cta-clickbank">🥑 Get My FREE Custom Keto Plan Now</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <span>Keto With Zonaisha</span> — All Rights Reserved</p>
+  <p style="margin-top: 8px; font-size: 0.75rem;">This site contains affiliate links. I may earn a commission when you purchase through my links at no extra cost to you.</p>
+</footer>
+
+</body>
+</html>
